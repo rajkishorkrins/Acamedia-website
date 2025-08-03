@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&family=Open+Sans:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER SECTION -->
+    <header>
+        <div class="nav-top">
+            <div class="logo">
+                <h3>ACADEMIA</h3>
+                <p>ONLINE EDUCATION & LEARNING</p>
+            </div>
+            <div class="work-hours">
+                <img src="images/clock.png" alt="Clock">
+                <p>8:00AM<br>8:00PM</p>
+            </div>
+            <div class="contact-phone">
+                <img src="images/telephone.png" alt="Phone">
+                <p>+91 9876 543 210</p>
+            </div>
+        </div>
+        <nav id="navbar">
+            <input type="checkbox" id="menu-toggle" />
+            <label class="hamburger" for="menu-toggle">&#9776;</label>
+            <ul id="menu">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#courses">ALL COURSES</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#pricing">PRICING</a></li>
+                <li><a href="#team">TEAM</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+                <li><a href="#journal">JOURNAL</a></li>
+                <li><a href="#certificate" class="get-certificate">GET CERTIFICATE</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Empower Your Learning Journey</h1>
+            <p>Explore top courses from experts. Build skills for your future – free & paid!</p>
+            <a href="#courses" class="btn">Browse Courses</a>
+        </div>
+    </section>
+    <!-- COURSES SECTION -->
+    <section class="courses-section" id="courses">
+        <h2>Our Courses</h2>
+        <div class="courses-grid">
+            <!-- Free Courses -->
+            <div class="course-card free-course">
+                <h3>Introduction to Python</h3>
+                <p>Start coding fast! Learn Python basics through interactive lessons.</p>
+                <span class="badge free">Free</span>
+                <button class="enroll-btn" data-course="Introduction to Python">Enroll</button>
+            </div>
+            <div class="course-card free-course">
+                <h3>English Communication Skills</h3>
+                <p>Boost your speaking and writing skills for success at school & work.</p>
+                <span class="badge free">Free</span>
+                <button class="enroll-btn" data-course="English Communication Skills">Enroll</button>
+            </div>
+            <div class="course-card free-course">
+                <h3>Excel for Beginners</h3>
+                <p>Master the basics of MS Excel: formulas, charts, and data analysis.</p>
+                <span class="badge free">Free</span>
+                <button class="enroll-btn" data-course="Excel for Beginners">Enroll</button>
+            </div>
+            <!-- Paid Courses -->
+            <div class="course-card paid-course">
+                <h3>Fullstack Web Development</h3>
+                <p>Become a web dev pro: HTML, CSS, JS, React & Node – build real projects!</p>
+                <span class="badge paid">&#8377;4999</span>
+                <button class="enroll-btn" data-course="Fullstack Web Development">Buy Now</button>
+            </div>
+            <div class="course-card paid-course">
+                <h3>Data Science Mastery</h3>
+                <p>Data analysis, visualization, & ML using Python, Pandas, & scikit-learn.</p>
+                <span class="badge paid">&#8377;6499</span>
+                <button class="enroll-btn" data-course="Data Science Mastery">Buy Now</button>
+            </div>
+            <div class="course-card paid-course">
+                <h3>Advanced Java Programming</h3>
+                <p>Gain professional Java skills – OOP, GUIs, databases & real apps.</p>
+                <span class="badge paid">&#8377;3999</span>
+                <button class="enroll-btn" data-course="Advanced Java Programming">Buy Now</button>
+            </div>
+        </div>
+    </section>
+    <!-- CONTACT/BUY SECTION -->
+    <section class="contact-section" id="contact">
+        <h2>Buy a Course / Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <select name="course" id="select-course" required>
+                <option value="">Select Course</option>
+                <option value="Introduction to Python">Introduction to Python (Free)</option>
+                <option value="English Communication Skills">English Communication Skills (Free)</option>
+                <option value="Excel for Beginners">Excel for Beginners (Free)</option>
+                <option value="Fullstack Web Development">Fullstack Web Development (Paid)</option>
+                <option value="Data Science Mastery">Data Science Mastery (Paid)</option>
+                <option value="Advanced Java Programming">Advanced Java Programming (Paid)</option>
+            </select>
+            <textarea name="message" rows="4" placeholder="Your message (if any)"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="form-response" class="form-response"></div>
+    </section>
+    <!-- FEATURES SECTION -->
+    <section class="features" id="about">
+        <h2>Why Choose Academia?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h4>Expert Instructors</h4>
+                <p>All our teachers are experienced professionals.</p>
+            </div>
+            <div class="feature-card">
+                <h4>Flexible Learning</h4>
+                <p>Learn at your own pace with 24x7 access to all lessons.</p>
+            </div>
+            <div class="feature-card">
+                <h4>Certification</h4>
+                <p>Earn certificates to boost your career after every course.</p>
+            </div>
+        </div>
+    </section>
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="journal">
+        <h2>What Our Students Say</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial active">
+                <p>"Academia's Python course made coding easy and fun!"</p>
+                <span>- Priya, Student</span>
+            </div>
+            <div class="testimonial">
+                <p>"I landed my first IT job after taking Fullstack Web Dev!"</p>
+                <span>- Rahul, Web Developer</span>
+            </div>
+            <div class="testimonial">
+                <p>"The teachers are helpful and supportive. Highly recommended."</p>
+                <span>- Sneha, Data Analyst</span>
+            </div>
+        </div>
+        <div class="testimonial-controls">
+            <span class="testi-dot active"></span>
+            <span class="testi-dot"></span>
+            <span class="testi-dot"></span>
+        </div>
+    </section>
+    <!-- FAQ -->
+    <section class="faq" id="pricing">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>Do I get a certificate after a free course?</summary>
+            <p>Yes! You receive a digital certificate for both free and paid courses.</p>
+        </details>
+        <details>
+            <summary>How can I pay for a paid course?</summary>
+            <p>You can pay using credit/debit card, UPI, or netbanking.</p>
+        </details>
+        <details>
+            <summary>Can I learn from mobile?</summary>
+            <p>Absolutely! Academia works smoothly on phone, tablet, and desktop.</p>
+        </details>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-main">
+            <div class="footer-col">
+                <h4>Academia</h4>
+                <p>Empowering millions to achieve more through skill learning!</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>Email: info@academia.com<br>Call: +91 9876 543 210</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <p>
+                    <a href="#">Instagram</a> |
+                    <a href="#">Twitter</a> |
+                    <a href="#">Facebook</a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Academia. All Rights Reserved.
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
